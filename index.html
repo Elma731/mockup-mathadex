@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathadex Properties Limited | Premium Real Estate Sales, Rentals and Management in Abuja</title>
+  <meta name="description" content="Mathadex Properties Limited is a full-service real estate brokerage offering luxury sales, long-term rentals and property management across Mabushi, Life Camp, Jahi and Wuye, Abuja. Surest connect when it comes to shelter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">&#8593;</button>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo" aria-label="Mathadex Properties — Home">
+      <!-- SVG logo mark matching their actual brand icon -->
+      <svg class="logo-mark-svg" width="42" height="40" viewBox="0 0 42 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="gLogo" x1="0" y1="0" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E0C078"/>
+            <stop offset="55%" stop-color="#C9A24B"/>
+            <stop offset="100%" stop-color="#A8842F"/>
+          </linearGradient>
+        </defs>
+        <!-- Roof / gable triangle -->
+        <polygon points="21,3 0,23 42,23" fill="url(#gLogo)"/>
+        <!-- Window in roof -->
+        <rect x="17.5" y="17" width="7" height="6" rx="0.5" fill="#0E0E0C"/>
+        <!-- Left building -->
+        <rect x="2" y="19" width="9" height="18" rx="0.5" fill="url(#gLogo)" opacity="0.85"/>
+        <rect x="3.5" y="21" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+        <rect x="3.5" y="23.5" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+        <rect x="3.5" y="26" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+        <!-- Center building (tallest) -->
+        <rect x="15" y="10" width="12" height="27" rx="0.5" fill="url(#gLogo)"/>
+        <rect x="18" y="12" width="3.5" height="5" rx="0.5" fill="#0E0E0C" opacity="0.25"/>
+        <rect x="22.5" y="12" width="3" height="5" rx="0.5" fill="#0E0E0C" opacity="0.25"/>
+        <!-- Right building -->
+        <rect x="31" y="16" width="9" height="21" rx="0.5" fill="url(#gLogo)" opacity="0.85"/>
+        <rect x="32.5" y="18" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+        <rect x="32.5" y="20.5" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+        <rect x="32.5" y="23" width="6" height="1" rx="0.3" fill="#0E0E0C" opacity="0.3"/>
+      </svg>
+      <div class="logo-lockup">
+        <span class="logo-name">MATHADEX</span>
+        <div class="logo-sub-row">
+          <span class="logo-rule"></span>
+          <span class="logo-sub">PROPERTIES LIMITED</span>
+          <span class="logo-rule"></span>
+        </div>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-enquire">Enquire</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">&#10005;</button>
+    <div class="mobile-logo-wrap">
+      <svg width="36" height="34" viewBox="0 0 42 40" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="gMob" x1="0" y1="0" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E0C078"/>
+            <stop offset="55%" stop-color="#C9A24B"/>
+            <stop offset="100%" stop-color="#A8842F"/>
+          </linearGradient>
+        </defs>
+        <polygon points="21,3 0,23 42,23" fill="url(#gMob)"/>
+        <rect x="17.5" y="17" width="7" height="6" rx="0.5" fill="#15140F"/>
+        <rect x="2" y="19" width="9" height="18" rx="0.5" fill="url(#gMob)" opacity="0.85"/>
+        <rect x="15" y="10" width="12" height="27" rx="0.5" fill="url(#gMob)"/>
+        <rect x="31" y="16" width="9" height="21" rx="0.5" fill="url(#gMob)" opacity="0.85"/>
+      </svg>
+      <div>
+        <span class="logo-name">MATHADEX</span>
+        <span class="logo-sub">PROPERTIES LIMITED</span>
+      </div>
+    </div>
+    <ul>
+      <li><a href="#properties" class="mobile-link">Properties</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <p class="mobile-tagline">Surest connect when it comes to shelter.</p>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80" alt="Luxury property in Abuja" loading="eager" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-label-wrap">
+        <div class="hero-rule"></div>
+        <span class="hero-label">ABUJA, NIGERIA</span>
+        <div class="hero-rule"></div>
+      </div>
+      <h1 class="hero-heading">
+        Find Your Place<br>
+        <em>in Abuja.</em>
+      </h1>
+      <p class="hero-sub">Mathadex Properties is a full-service real estate brokerage helping you buy, rent and manage premium homes across Abuja's finest neighborhoods. Surest connect when it comes to shelter.</p>
+      <div class="hero-buttons">
+        <a href="#properties" class="btn-gold">View Properties</a>
+        <a href="#contact" class="btn-ghost">List With Us</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <span class="hs-line"></span>
+        <span class="hs-text">SCROLL</span>
+      </div>
+    </div>
+
+    <!-- Floating property cards -->
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Mabushi Duplex" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h4 class="card-name">5-Bed Detached Duplex</h4>
+          <p class="card-location">Mabushi, Abuja</p>
+          <p class="card-price">From &#8358;300,000,000</p>
+        </div>
+      </div>
+      <div class="hero-card hero-card--featured">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400&q=80" alt="Jahi Terrace" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h4 class="card-name">4-Bed Terrace Duplex</h4>
+          <p class="card-location">Jahi, Abuja</p>
+          <p class="card-price">From &#8358;310,000,000</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&q=80" alt="Life Camp Terrace" loading="lazy" />
+        </div>
+        <div class="card-body">
+          <h4 class="card-name">4-Bed Serviced Terrace</h4>
+          <p class="card-location">Life Camp, Abuja</p>
+          <p class="card-price">&#8358;15,000,000 / year</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TAGLINE DIVIDER ═══ -->
+  <div class="tagline-strip" aria-hidden="true">
+    <span class="ts-item">Luxury Property Sales</span>
+    <span class="ts-sep">&#10022;</span>
+    <span class="ts-item">Long-Term Rentals</span>
+    <span class="ts-sep">&#10022;</span>
+    <span class="ts-item">Property Management</span>
+    <span class="ts-sep">&#10022;</span>
+    <span class="ts-item">Real Estate Consultancy</span>
+    <span class="ts-sep">&#10022;</span>
+    <span class="ts-item">Abuja, Nigeria</span>
+  </div>
+
+  <!-- ═══ PROPERTIES ═══ -->
+  <section class="properties-section" id="properties">
+    <div class="ps-header reveal-block">
+      <div class="ps-header-left">
+        <span class="section-eyebrow">OUR PORTFOLIO</span>
+        <h2>Premium Properties<br>Across Abuja.</h2>
+      </div>
+      <p class="ps-header-right">Every listing personally verified and selected for quality — from spacious duplexes in Mabushi to elegantly furnished serviced terraces in Life Camp.</p>
+    </div>
+
+    <div class="properties-grid">
+
+      <article class="prop-card reveal-block" data-delay="0">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="5-Bedroom Detached Duplex, Mabushi" loading="lazy" />
+          <div class="prop-card-img-overlay"></div>
+        </div>
+        <div class="prop-card-info">
+          <p class="prop-card-loc">Mabushi, Abuja</p>
+          <h3 class="prop-card-name">5-Bedroom Detached Duplex</h3>
+          <p class="prop-card-desc">A spacious detached family duplex with private BQ, now available for sale.</p>
+          <div class="prop-card-foot">
+            <span class="prop-card-price">From &#8358;300,000,000</span>
+            <a href="#contact" class="prop-card-cta">Enquire &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prop-card reveal-block" data-delay="120">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=80" alt="4-Bedroom Terrace Duplex, Jahi" loading="lazy" />
+          <div class="prop-card-img-overlay"></div>
+        </div>
+        <div class="prop-card-info">
+          <p class="prop-card-loc">Jahi, Abuja</p>
+          <h3 class="prop-card-name">4-Bedroom Terrace Duplex</h3>
+          <p class="prop-card-desc">A newly built terrace duplex with attached BQ in a serene location, available for sale.</p>
+          <div class="prop-card-foot">
+            <span class="prop-card-price">From &#8358;310,000,000</span>
+            <a href="#contact" class="prop-card-cta">Enquire &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prop-card reveal-block" data-delay="240">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" alt="4-Bedroom Serviced Terrace, Life Camp" loading="lazy" />
+          <div class="prop-card-img-overlay"></div>
+        </div>
+        <div class="prop-card-info">
+          <p class="prop-card-loc">Life Camp, Abuja</p>
+          <h3 class="prop-card-name">4-Bedroom Serviced Terrace</h3>
+          <p class="prop-card-desc">An elegantly furnished serviced terrace with inverter power and smart features, available to lease.</p>
+          <div class="prop-card-foot">
+            <span class="prop-card-price">&#8358;15,000,000 / year</span>
+            <a href="#contact" class="prop-card-cta">Enquire &#8594;</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-image reveal-block">
+        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900&q=80" alt="Mathadex Properties Abuja" loading="lazy" />
+        <div class="about-img-overlay">
+          <blockquote class="about-pull-quote">
+            &#8220;Surest connect when it<br>comes to shelter.&#8221;
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="about-text reveal-block" data-delay="150">
+        <span class="section-eyebrow">WHO WE ARE</span>
+        <h2>A Name You Can Trust<br>With Your Next Home.</h2>
+        <div class="gold-rule"></div>
+        <p>At Mathadex Properties, we believe finding a home should feel personal, not transactional. As a full-service brokerage, we guide buyers, tenants and investors through every step — from luxury sales in Jahi and Mabushi to premium serviced rentals in Life Camp.</p>
+        <p class="about-p2">With us, you are always the surest connect when it comes to shelter.</p>
+        <ul class="about-list">
+          <li>Premium verified listings</li>
+          <li>Sales and long-term rentals</li>
+          <li>Trusted by diaspora clients</li>
+          <li>Full property management</li>
+        </ul>
+        <a href="#contact" class="btn-ghost-gold">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section class="services" id="services">
+    <div class="services-inner">
+      <div class="services-header reveal-block">
+        <span class="section-eyebrow">WHAT WE DO</span>
+        <h2>How We Help You</h2>
+        <p class="services-sub">Whether you are buying, renting or managing a property, we have a service crafted for you.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-block" data-delay="0">
+          <div class="sc-number">01</div>
+          <div class="sc-rule"></div>
+          <h3 class="sc-title">Luxury Property Sales</h3>
+          <p class="sc-desc">Premium homes for sale across Mabushi, Jahi, Wuye and Abuja's most desirable districts.</p>
+        </div>
+        <div class="service-card reveal-block" data-delay="100">
+          <div class="sc-number">02</div>
+          <div class="sc-rule"></div>
+          <h3 class="sc-title">Long-Term Rentals</h3>
+          <p class="sc-desc">Quality serviced apartments and duplexes available for comfortable long-term leasing.</p>
+        </div>
+        <div class="service-card reveal-block" data-delay="200">
+          <div class="sc-number">03</div>
+          <div class="sc-rule"></div>
+          <h3 class="sc-title">Property Management</h3>
+          <p class="sc-desc">Complete end-to-end care of your residential and investment properties across Abuja.</p>
+        </div>
+        <div class="service-card reveal-block" data-delay="300">
+          <div class="sc-number">04</div>
+          <div class="sc-rule"></div>
+          <h3 class="sc-title">Real Estate Consultancy</h3>
+          <p class="sc-desc">Honest, expert guidance for buyers, sellers and investors at every step of their journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-inner">
+      <div class="testimonials-header reveal-block">
+        <span class="section-eyebrow">CLIENT WORDS</span>
+        <h2>Words From<br>Our Clients</h2>
+      </div>
+
+      <!-- Asymmetric layout: one large featured + two smaller -->
+      <div class="testimonials-layout">
+
+        <div class="tc-featured reveal-block" data-delay="0">
+          <div class="tc-quote-mark">&#8220;</div>
+          <p class="tc-quote-large">Mathadex helped us find our family duplex in Mabushi and made the whole process feel effortless and genuinely warm. We never felt like just another sale.</p>
+          <div class="tc-footer">
+            <div class="tc-rule"></div>
+            <span class="tc-name">Emeka O.</span>
+            <span class="tc-loc">Homeowner, Mabushi</span>
+          </div>
+        </div>
+
+        <div class="tc-secondary-stack">
+          <div class="testimonial-card-sm reveal-block" data-delay="120">
+            <div class="tc-quote-mark-sm">&#8220;</div>
+            <p class="tc-quote-sm">I leased a serviced apartment in Life Camp through them and everything was handled with such care and professionalism. Truly the surest connect.</p>
+            <div class="tc-footer-sm">
+              <span class="tc-name">Amaka N.</span>
+              <span class="tc-loc">Tenant, Life Camp</span>
+            </div>
+          </div>
+          <div class="testimonial-card-sm reveal-block" data-delay="240">
+            <div class="tc-quote-mark-sm">&#8220;</div>
+            <p class="tc-quote-sm">As a diaspora investor, trust matters most. Mathadex handled my Jahi purchase remotely with complete honesty and warmth. Highly recommended.</p>
+            <div class="tc-footer-sm">
+              <span class="tc-name">Bola T.</span>
+              <span class="tc-loc">Diaspora Investor, United Kingdom</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA — image-backed ═══ -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1600&q=80" alt="" loading="lazy" aria-hidden="true" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="cta-inner reveal-block">
+      <div class="cta-logo-mark" aria-hidden="true">
+        <svg width="52" height="50" viewBox="0 0 42 40" fill="none">
+          <defs>
+            <linearGradient id="gCta" x1="0" y1="0" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E0C078"/>
+              <stop offset="55%" stop-color="#C9A24B"/>
+              <stop offset="100%" stop-color="#A8842F"/>
+            </linearGradient>
+          </defs>
+          <polygon points="21,3 0,23 42,23" fill="url(#gCta)" opacity="0.6"/>
+          <rect x="17.5" y="17" width="7" height="6" rx="0.5" fill="rgba(14,14,12,0.6)"/>
+          <rect x="2" y="19" width="9" height="18" rx="0.5" fill="url(#gCta)" opacity="0.55"/>
+          <rect x="15" y="10" width="12" height="27" rx="0.5" fill="url(#gCta)" opacity="0.6"/>
+          <rect x="31" y="16" width="9" height="21" rx="0.5" fill="url(#gCta)" opacity="0.55"/>
+        </svg>
+      </div>
+      <h2>Let Us Help You Find<br><em>the Right Place.</em></h2>
+      <p class="cta-sub">Whether you are buying, renting or listing a property, Mathadex Properties is your surest connect. Reach out today and let us find your shelter.</p>
+      <div class="cta-buttons">
+        <a href="#properties" class="btn-gold">View Properties</a>
+        <a href="#contact" class="btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text reveal-block">
+        <span class="section-eyebrow">REACH OUT</span>
+        <h2>Begin Your<br><em>Journey Home</em></h2>
+        <div class="gold-rule"></div>
+        <p>Our team is ready to guide you through every step of finding your perfect property across Abuja.</p>
+        <div class="contact-details">
+          <a href="mailto:hello@mathadexproperties.com" class="contact-detail-item">
+            <span class="cdi-label">Email</span>
+            <span class="cdi-value">hello@mathadexproperties.com</span>
+          </a>
+          <a href="tel:+2340000000000" class="contact-detail-item">
+            <span class="cdi-label">Phone</span>
+            <span class="cdi-value">+234 000 000 0000</span>
+          </a>
+          <a href="https://instagram.com/mathadexproperty" target="_blank" rel="noopener" class="contact-detail-item">
+            <span class="cdi-label">Instagram</span>
+            <span class="cdi-value">@mathadexproperty</span>
+          </a>
+          <div class="contact-detail-item">
+            <span class="cdi-label">Address</span>
+            <span class="cdi-value">Abuja, FCT, Nigeria</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-block" data-delay="150">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <input type="text" name="name" placeholder="Full Name" autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <input type="email" name="email" placeholder="Email Address" autocomplete="email" />
+          </div>
+          <div class="form-field">
+            <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" />
+          </div>
+          <div class="form-field form-select-wrap">
+            <select name="interest" id="enquiryType">
+              <option value="" disabled selected>Select Enquiry Type</option>
+              <option value="buy">Buy a Property</option>
+              <option value="rent">Rent a Property</option>
+              <option value="list">List My Property</option>
+              <option value="management">Property Management</option>
+              <option value="consultancy">Consultancy</option>
+              <option value="general">General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <textarea name="message" placeholder="Tell us about your property goals..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Enquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-brand-bg" aria-hidden="true">MATHADEX</div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="34" height="32" viewBox="0 0 42 40" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="gFoot" x1="0" y1="0" x2="42" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E0C078"/>
+                <stop offset="55%" stop-color="#C9A24B"/>
+                <stop offset="100%" stop-color="#A8842F"/>
+              </linearGradient>
+            </defs>
+            <polygon points="21,3 0,23 42,23" fill="url(#gFoot)"/>
+            <rect x="17.5" y="17" width="7" height="6" rx="0.5" fill="#0E0E0C"/>
+            <rect x="2" y="19" width="9" height="18" rx="0.5" fill="url(#gFoot)" opacity="0.85"/>
+            <rect x="15" y="10" width="12" height="27" rx="0.5" fill="url(#gFoot)"/>
+            <rect x="31" y="16" width="9" height="21" rx="0.5" fill="url(#gFoot)" opacity="0.85"/>
+          </svg>
+          <div class="footer-logo-text">
+            <span class="logo-name">MATHADEX</span>
+            <div class="logo-sub-row">
+              <span class="logo-rule"></span>
+              <span class="logo-sub">PROPERTIES LIMITED</span>
+              <span class="logo-rule"></span>
+            </div>
+          </div>
+        </div>
+        <p class="footer-tagline">Surest connect when it<br>comes to shelter.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/mathadexproperty" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7H10v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Properties</h5>
+        <a href="#properties">For Sale</a>
+        <a href="#properties">For Rent</a>
+        <a href="#properties">Serviced</a>
+        <a href="#properties">Mabushi</a>
+        <a href="#properties">Jahi</a>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#services">Sales</a>
+        <a href="#services">Rentals</a>
+        <a href="#services">Management</a>
+        <a href="#services">Consultancy</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:hello@mathadexproperties.com">hello@mathadexproperties.com</a>
+        <span>Abuja, FCT, Nigeria</span>
+        <a href="https://instagram.com/mathadexproperty" target="_blank" rel="noopener">@mathadexproperty</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&#169; 2026 Mathadex Properties Limited. All rights reserved.</span>
+      <span>Privacy Policy &nbsp;&middot;&nbsp; Terms</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
